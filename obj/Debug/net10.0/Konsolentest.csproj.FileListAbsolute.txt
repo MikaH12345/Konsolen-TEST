@@ -1,0 +1,15 @@
+C:\Users\MIka\Documents\Konsolentest\bin\Debug\net10.0\Konsolentest.exe
+C:\Users\MIka\Documents\Konsolentest\bin\Debug\net10.0\Konsolentest.deps.json
+C:\Users\MIka\Documents\Konsolentest\bin\Debug\net10.0\Konsolentest.runtimeconfig.json
+C:\Users\MIka\Documents\Konsolentest\bin\Debug\net10.0\Konsolentest.dll
+C:\Users\MIka\Documents\Konsolentest\bin\Debug\net10.0\Konsolentest.pdb
+C:\Users\MIka\Documents\Konsolentest\obj\Debug\net10.0\Konsolentest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MIka\Documents\Konsolentest\obj\Debug\net10.0\Konsolentest.AssemblyInfoInputs.cache
+C:\Users\MIka\Documents\Konsolentest\obj\Debug\net10.0\Konsolentest.AssemblyInfo.cs
+C:\Users\MIka\Documents\Konsolentest\obj\Debug\net10.0\Konsolentest.csproj.CoreCompileInputs.cache
+C:\Users\MIka\Documents\Konsolentest\obj\Debug\net10.0\Konsolentest.sourcelink.json
+C:\Users\MIka\Documents\Konsolentest\obj\Debug\net10.0\Konsolentest.dll
+C:\Users\MIka\Documents\Konsolentest\obj\Debug\net10.0\refint\Konsolentest.dll
+C:\Users\MIka\Documents\Konsolentest\obj\Debug\net10.0\Konsolentest.pdb
+C:\Users\MIka\Documents\Konsolentest\obj\Debug\net10.0\Konsolentest.genruntimeconfig.cache
+C:\Users\MIka\Documents\Konsolentest\obj\Debug\net10.0\ref\Konsolentest.dll
